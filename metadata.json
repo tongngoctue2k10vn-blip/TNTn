@@ -1,0 +1,6 @@
+{
+  "name": "Khám phá Du lịch và Ẩm thực Ninh Bình",
+  "description": "Trang web tương tác khám phá danh thắng di sản, mô hình 3D địa danh, tinh hoa ẩm thực và trò chơi đố vui tỉnh Ninh Bình dành cho học sinh và du khách.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
