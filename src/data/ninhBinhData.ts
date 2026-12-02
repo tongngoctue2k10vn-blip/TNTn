@@ -1,3 +1,15 @@
+import heroTrangAnImg from '../assets/images/hero_trang_an_ninh_binh_1796175267149.jpg';
+import placeTrangAnImg from '../assets/images/place_trang_an_real_1796175517854.jpg';
+import placeTamCocImg from '../assets/images/place_tam_coc_real_1796175515554.jpg';
+import placeHangMuaImg from '../assets/images/place_hang_mua_real_1796175518034.jpg';
+import placeHoaLuImg from '../assets/images/place_hoa_lu_real_1796175517655.jpg';
+import placeCucPhuongImg from '../assets/images/place_cuc_phuong_real_1796175520489.jpg';
+import foodComChayImg from '../assets/images/food_com_chay_ninh_binh_1796175267056.jpg';
+import foodDeNuiImg from '../assets/images/food_thit_de_nui_1796175267242.jpg';
+import foodMienLuonImg from '../assets/images/food_mien_luon_ninh_binh_1796175268338.jpg';
+import foodNemYenMacImg from '../assets/images/food_nem_chua_yen_mac_1796175268230.jpg';
+import foodXoiTrungKienImg from '../assets/images/food_xoi_trung_kien_1796175268916.jpg';
+
 export type PlaceId =
   | 'trang-an'
   | 'tam-coc'
@@ -53,8 +65,7 @@ export interface QuizQuestion {
   explanation: string;
 }
 
-export const HERO_IMAGE_PATH =
-  '/src/assets/images/hero_trang_an_ninh_binh_1796175267149.jpg';
+export const HERO_IMAGE_PATH = heroTrangAnImg;
 
 export const placesData: PlaceItem[] = [
   {
@@ -63,7 +74,7 @@ export const placesData: PlaceItem[] = [
     shortName: 'Tràng An',
     location: 'Hoa Lư, Ninh Bình',
     category: 'Di sản Kép UNESCO',
-    image: '/src/assets/images/place_trang_an_real_1796175517854.jpg',
+    image: placeTrangAnImg,
     featuredImage: HERO_IMAGE_PATH,
     highlights: [
       'Đền Trình & Thủy Đình soi bóng mặt hồ',
@@ -116,7 +127,7 @@ export const placesData: PlaceItem[] = [
     shortName: 'Tam Cốc',
     location: 'Ninh Hải, Hoa Lư',
     category: 'Vịnh Hạ Long trên cạn',
-    image: '/src/assets/images/place_tam_coc_real_1796175515554.jpg',
+    image: placeTamCocImg,
     highlights: [
       'Ba hang tự nhiên: Hang Cả, Hang Hai, Hang Ba',
       'Sông Ngô Đồng rực vàng mùa lúa chín',
@@ -168,7 +179,7 @@ export const placesData: PlaceItem[] = [
     shortName: 'Hang Múa',
     location: 'Ninh Xuân, Hoa Lư',
     category: 'Tọa độ ngắm toàn cảnh',
-    image: '/src/assets/images/place_hang_mua_real_1796175518034.jpg',
+    image: placeHangMuaImg,
     highlights: [
       '486 bậc thang đá rồng uốn lượn',
       'Tượng rồng đá uy nghiêm trên đỉnh Ngọa Long',
@@ -220,7 +231,7 @@ export const placesData: PlaceItem[] = [
     shortName: 'Cố đô Hoa Lư',
     location: 'Trường Yên, Hoa Lư',
     category: 'Kinh đô Nghìn năm',
-    image: '/src/assets/images/place_hoa_lu_real_1796175517655.jpg',
+    image: placeHoaLuImg,
     highlights: [
       'Đền thờ Vua Đinh Tiên Hoàng uy nghiêm',
       'Đền thờ Vua Lê Đại Hành cổ kính',
@@ -272,7 +283,7 @@ export const placesData: PlaceItem[] = [
     shortName: 'Cúc Phương',
     location: 'Nho Quan, Ninh Bình',
     category: 'Sinh thái & Bảo tồn',
-    image: '/src/assets/images/place_cuc_phuong_real_1796175520489.jpg',
+    image: placeCucPhuongImg,
     highlights: [
       'Cây Chò Chỉ ngàn năm tuổi cao 45m',
       'Động Người Xưa (di chỉ khảo cổ 7.500 năm)',
@@ -326,7 +337,7 @@ export const foodsData: FoodItem[] = [
     name: 'Cơm cháy Ninh Bình',
     tag: 'Đặc sản Quốc gia',
     origin: 'Tràng An · TP. Hoa Lư',
-    image: '/src/assets/images/food_com_chay_ninh_binh_1796175267056.jpg',
+    image: foodComChayImg,
     shortDesc:
       'Giòn tan rụm rụm, vàng ươm thơm mùi gạo nếp cái hoa vàng, ăn kèm ruốc đậm đà hoặc nước sốt thịt dê nóng hổi.',
     localPlaces: [
@@ -351,7 +362,7 @@ export const foodsData: FoodItem[] = [
     name: 'Thịt dê núi Trường Yên',
     tag: 'Tinh hoa Núi đá',
     origin: 'Trường Yên · Tam Cốc',
-    image: '/src/assets/images/food_thit_de_nui_1796175267242.jpg',
+    image: foodDeNuiImg,
     shortDesc:
       'Thịt săn chắc, ít mỡ, thơm dịu mùi thảo mộc tự nhiên nhờ đàn dê leo trèo kiếm ăn trên các dãy núi đá vôi.',
     localPlaces: [
@@ -376,7 +387,7 @@ export const foodsData: FoodItem[] = [
     name: 'Miến lươn Ninh Bình',
     tag: 'Bữa sáng trứ danh',
     origin: 'TP. Hoa Lư · Hang Múa',
-    image: '/src/assets/images/food_mien_luon_ninh_binh_1796175268338.jpg',
+    image: foodMienLuonImg,
     shortDesc:
       'Nước dùng ninh từ xương lươn ngọt thanh sánh đậm, miến dong dai mềm ăn kèm lươn đồng chiên giòn và hoa chuối thái rối.',
     localPlaces: [
@@ -401,7 +412,7 @@ export const foodsData: FoodItem[] = [
     name: 'Nem chua Yên Mạc',
     tag: 'Ẩm thực Hoàng triều',
     origin: 'Yên Mạc · Yên Mô',
-    image: '/src/assets/images/food_nem_chua_yen_mac_1796175268230.jpg',
+    image: foodNemYenMacImg,
     shortDesc:
       'Nem gói lá ổi, lá chuối truyền thống từ vùng Yên Mô – món ngon nức tiếng từng được dâng tiến vua thời xưa.',
     localPlaces: [
@@ -426,7 +437,7 @@ export const foodsData: FoodItem[] = [
     name: 'Xôi trứng kiến Nho Quan',
     tag: 'Đặc sản Núi rừng',
     origin: 'Nho Quan · Cúc Phương',
-    image: '/src/assets/images/food_xoi_trung_kien_1796175268916.jpg',
+    image: foodXoiTrungKienImg,
     shortDesc:
       'Món ăn truyền thống độc đáo của đồng bào dân tộc Mường vùng núi Nho Quan gần Vườn Quốc gia Cúc Phương.',
     localPlaces: [
